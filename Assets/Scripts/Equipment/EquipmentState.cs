@@ -34,10 +34,6 @@ public class EquipmentState
                     "У слота оборудования отсутствует ID."
                 );
 
-            if (slot.Component == null)
-                throw new InvalidOperationException(
-                    $"У слота {slot.Id} не назначен компонент."
-                );
 
             if (string.IsNullOrWhiteSpace(slot.Component.Id))
                 throw new InvalidOperationException(

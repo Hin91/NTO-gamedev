@@ -17,5 +17,5 @@ MonoBehaviour:
   valueType: 1
   defaultBoolValue: 0
   defaultFloatValue: 20
-  minFloatValue: 10
+  minFloatValue: 15
   maxFloatValue: 45

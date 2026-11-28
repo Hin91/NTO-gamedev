@@ -64,11 +64,7 @@ public class EquipmentInteractionUI : MonoBehaviour
 
         foreach (ComponentSlotDefinition slot in equipment.Definition.Slots)
         {
-            if (!equipment.State.TryGetComponent(slot.Id, out ComponentState componentState))
-            {
-                Debug.LogError($"Не найден компонент для слота {slot.Id}.");
-                continue;
-            }
+            equipment.State.TryGetComponent(slot.Id, out ComponentState componentState);
 
             ComponentSlotUI slotUI = Instantiate(
                 componentSlotPrefab,
